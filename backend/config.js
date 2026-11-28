@@ -1,1 +1,2 @@
-export const MongoURL = "mongodb+srv://ajaysommi:5Q1e8zkzOmcuiVvn@gatorgoods.hm2wj.mongodb.net/marketplace-collection?retryWrites=true&w=majority&appName=GatorGoods";
+// Set MONGODB_URI in your environment (for example in a local .env file that is not committed).
+export const MongoURL = process.env.MONGODB_URI;
